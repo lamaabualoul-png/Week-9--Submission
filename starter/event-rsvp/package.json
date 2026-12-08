@@ -1,0 +1,14 @@
+{
+  "name": "event-rsvp",
+  "version": "1.0.0",
+  "description": "Small Event RSVP web app (Express + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.0"
+  }
+}
